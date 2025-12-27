@@ -1,0 +1,25 @@
+RAG Evaluation Question Set
+
+1. What is the refund window for eligible products?
+(Expected: Fully answerable from the Refund Policy)
+
+2. Are shipping charges refundable, and under what conditions?
+(Expected: Fully answerable, requires correct exception handling)
+
+3. When can an order be cancelled without incurring any cancellation fees?
+(Expected: Fully answerable from the Cancellation Policy)
+
+4. What options does a customer have if an order has already been shipped?
+(Expected: Partially answerable – cancellation is not allowed, refund/return depends on eligibility)
+
+5. How long does international shipping usually take, and what factors can affect delivery time?
+(Expected: Fully answerable, requires synthesizing multiple clauses)
+
+6. Are customers responsible for return shipping costs?
+(Expected: Partially answerable – depends on reason for return)
+
+7. Are digital products eligible for refunds?
+(Expected: Unanswerable – must explicitly say “I don’t know based on the provided documents”)
+
+8. Is weekend or same-day delivery available for any shipping method?
+(Expected: Unanswerable – not mentioned in the policies)
